@@ -1,6 +1,6 @@
 cask "android-messages-plus" do
   version "7.2.0"
-  sha256 "13c84c236e1ffaa306554ddfe14e345123de360e4ff139bcc70011afa5711bd6"
+  sha256 "c552b3175a56e81a893e85ba202139441b0d8bfbc5e40c640f305bff0f3dffc8"
 
   url "https://github.com/LanikSJ/android-messages-desktop/releases/download/#{version}/Android-Messages-v#{version}-mac-universal.zip"
   name "Android Messages Desktop"
